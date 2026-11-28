@@ -31,11 +31,11 @@
     .navlinks a:hover, .navlinks a.active { color:var(--accent); font-weight:700; }
 
     .hero { padding:64px 0 48px; }
-    .hero-grid { display:grid; grid-template-columns:1fr auto; align-items:center; gap:36px; }
+    .hero-grid { display:grid; grid-template-columns:1fr auto; align-items:center; gap:44px; }
     .eyebrow { color:var(--accent); font-size:.76rem; text-transform:uppercase; letter-spacing:.18em; font-weight:800; }
     h1 { font-size:clamp(2.2rem, 6.5vw, 4.6rem); line-height:1.05; letter-spacing:-.05em; margin:12px 0 16px; }
     h1 em { color:var(--accent); font-style:normal; }
-    .hero p { color:var(--muted); max-width:620px; font-size:1.04rem; margin:0; }
+    .hero p { color:var(--muted); max-width:580px; font-size:1.04rem; margin:0; }
     .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
     .btn {
       display:inline-flex; align-items:center; justify-content:center; min-height:46px;
@@ -47,14 +47,13 @@
     .btn.primary:hover { color:#ffffff; opacity:.92; }
 
     .photo-box { text-align:center; }
-    .photo-2x2 {
-      width:176px; height:176px; border-radius:14px; overflow:hidden;
-      background:var(--panel2); border:2px dashed #cbbba9;
-      display:flex; align-items:center; justify-content:center; margin:0 auto 8px;
-      box-shadow:0 8px 24px rgba(38,34,32,.04);
+    .hero-photo {
+      width:260px; height:260px; border-radius:20px; overflow:hidden;
+      background:var(--panel2); border:1px solid var(--line);
+      display:flex; align-items:center; justify-content:center; margin:0 auto;
+      box-shadow:0 14px 32px rgba(38,34,32,.08);
     }
-    .photo-2x2 img { width:100%; height:100%; object-fit:cover; display:block; }
-    .photo-caption { font-size:.78rem; color:var(--muted); }
+    .hero-photo img { width:100%; height:100%; object-fit:cover; object-position:center top; display:block; }
 
     .tools-section { padding:20px 0 56px; }
     .tools-section h2 { font-size:clamp(1.45rem, 3.2vw, 2rem); letter-spacing:-.04em; margin:6px 0 18px; }
@@ -82,6 +81,7 @@
       .hero { padding:36px 0 40px; }
       .hero-grid { grid-template-columns:1fr; gap:24px; text-align:center; }
       .photo-box { order:-1; }
+      .hero-photo { width:210px; height:210px; }
       .hero p { margin:0 auto; }
       .actions { justify-content:center; }
     }
@@ -112,8 +112,8 @@
       <div class="wrap hero-grid">
         <div>
           <div class="eyebrow">Professional Portfolio</div>
-          <h1>Reliable support.<br><em>Creative solutions.</em></h1>
-          <p>I'm <strong>Jay Bonie I. Odiamar</strong> — IT support, graphic design, social media, marketing assistance, and office administration.</p>
+          <h1>Jay Bonie<br><em>I. Odiamar</em></h1>
+          <p>IT Support, Graphic Design, Social Media, Marketing Assistance, and Office Administration.</p>
           <div class="actions">
             <a class="btn primary" href="designs.html">View Designs</a>
             <a class="btn" href="contact.html">Contact</a>
@@ -121,21 +121,19 @@
         </div>
 
         <div class="photo-box">
-          <div class="photo-2x2">
-            <img src="designs/pic.png" alt="2x2 Photo of Jay Bonie I. Odiamar" onerror="this.style.display='none'; this.parentNode.innerHTML='<span style=&quot;font-size:.8rem;color:#6e665f;padding:10px;&quot;>2x2 Photo unavailable</span>';">
+          <div class="hero-photo">
+            <img src="designs/pic.png" alt="Portrait of Jay Bonie I. Odiamar" onerror="this.style.display='none'; this.parentNode.innerHTML='<span style=&quot;font-size:.85rem;color:#6e665f;padding:12px;&quot;>Portrait unavailable</span>';">
           </div>
-          <div class="photo-caption">2x2 ID Photo</div>
         </div>
       </div>
     </section>
 
     <section class="tools-section">
       <div class="wrap">
-        <div class="eyebrow">Stack & Workflow</div>
+        <div class="eyebrow">Stack &amp; Workflow</div>
         <h2>Tools I Use</h2>
 
         <div class="tools-grid">
-          <!-- ChatGPT -->
           <div class="tool-card">
             <div class="tool-logo" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="#8d674f" stroke-width="1.8">
@@ -149,11 +147,10 @@
             </div>
             <div>
               <div class="tool-name">ChatGPT</div>
-              <div class="tool-role">Research, Writing & Support</div>
+              <div class="tool-role">Research, Writing &amp; Support</div>
             </div>
           </div>
 
-          <!-- Claude -->
           <div class="tool-card">
             <div class="tool-logo" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="#a66f4b" stroke-width="2" stroke-linecap="round">
@@ -163,11 +160,10 @@
             </div>
             <div>
               <div class="tool-name">Claude</div>
-              <div class="tool-role">Drafting & Analysis</div>
+              <div class="tool-role">Drafting &amp; Analysis</div>
             </div>
           </div>
 
-          <!-- Grok -->
           <div class="tool-card">
             <div class="tool-logo" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="#262220" stroke-width="2.1" stroke-linecap="round">
@@ -179,11 +175,10 @@
             </div>
             <div>
               <div class="tool-name">Grok</div>
-              <div class="tool-role">Trends & Quick Lookup</div>
+              <div class="tool-role">Trends &amp; Quick Lookup</div>
             </div>
           </div>
 
-          <!-- Cursor -->
           <div class="tool-card">
             <div class="tool-logo" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none">
@@ -193,11 +188,10 @@
             </div>
             <div>
               <div class="tool-name">Cursor</div>
-              <div class="tool-role">AI Code & Web Editing</div>
+              <div class="tool-role">AI Code &amp; Web Editing</div>
             </div>
           </div>
 
-          <!-- VS Code -->
           <div class="tool-card">
             <div class="tool-logo" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="#262220" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
@@ -207,11 +201,10 @@
             </div>
             <div>
               <div class="tool-name">VS Code</div>
-              <div class="tool-role">HTML, CSS & Script Editor</div>
+              <div class="tool-role">HTML, CSS &amp; Script Editor</div>
             </div>
           </div>
 
-          <!-- Photoshop -->
           <div class="tool-card">
             <div class="tool-logo" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none">
@@ -221,11 +214,10 @@
             </div>
             <div>
               <div class="tool-name">Photoshop</div>
-              <div class="tool-role">Pubmats, Banners & Graphics</div>
+              <div class="tool-role">Pubmats, Banners &amp; Graphics</div>
             </div>
           </div>
 
-          <!-- Canva -->
           <div class="tool-card">
             <div class="tool-logo" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none">
@@ -239,7 +231,6 @@
             </div>
           </div>
 
-          <!-- CapCut -->
           <div class="tool-card">
             <div class="tool-logo" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="#262220" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -253,7 +244,6 @@
             </div>
           </div>
 
-          <!-- MS Office & Google -->
           <div class="tool-card">
             <div class="tool-logo" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="#6e665f" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
@@ -264,8 +254,8 @@
               </svg>
             </div>
             <div>
-              <div class="tool-name">MS Office & Google</div>
-              <div class="tool-role">Docs, Sheets & Admin</div>
+              <div class="tool-name">MS Office &amp; Google</div>
+              <div class="tool-role">Docs, Sheets &amp; Admin</div>
             </div>
           </div>
         </div>
