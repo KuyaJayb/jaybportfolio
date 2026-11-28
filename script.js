@@ -18,18 +18,35 @@ document.addEventListener('DOMContentLoaded', () => {
   const galleryGrid = document.getElementById('gallery-grid');
   if (galleryGrid) {
     const designs = [
-      { title: 'Event Backdrop & Display Layout', category: 'Events', src: 'design-1.jpg' },
-      { title: 'Social Media Promo Pubmat', category: 'Social Media', src: 'design-2.jpg' },
-      { title: 'Community Tournament Poster', category: 'Events', src: 'design-3.jpg' },
-      { title: 'Brand & Tarpaulin Print Layout', category: 'Print', src: 'design-4.jpg' },
-      { title: 'Digital Publication Header', category: 'Social Media', src: 'design-5.jpg' },
-      { title: 'Promotional Flyer & Banner', category: 'Print', src: 'design-6.jpg' },
-      { title: 'Product Feature Graphic', category: 'Social Media', src: 'design-7.jpg' },
-      { title: 'Large Format Tarpaulin Design', category: 'Print', src: 'design-8.jpg' },
-      { title: 'Social Campaign Visual Set', category: 'Events', src: 'design-9.jpg' }
+      { title: 'CHINGGO Chess Social Pubmat', category: 'Pubmat', src: 'designs/1.png' },
+      { title: 'CHINGGO Chess Social Pubmat', category: 'Pubmat', src: 'designs/2.png' },
+      { title: 'Elite Newsfeed Logo', category: 'Pubmat', src: 'designs/Elite Newsfeed Logo.png' },
+      { title: 'Profile Portrait', category: 'Pubmat', src: 'designs/pic.png' },
+      { title: 'Event Banner', category: 'Tarpaulin', src: 'designs/504106776_1013900770929951_8130484112566600891_n.png' },
+      { title: 'Event Tarpaulin Display', category: 'Tarpaulin', src: 'designs/3.jpg' },
+      { title: 'Graduation', category: 'Tarpaulin', src: 'designs/tarp.jpg' },
+      { title: 'Event Tarpaulin Display', category: 'Tarpaulin', src: 'designs/4.jpg' },
+      { title: 'Event Tarpaulin Display', category: 'Tarpaulin', src: 'designs/5.jpg' },
+      { title: 'Event Tarpaulin Display', category: 'Tarpaulin', src: 'designs/6.jpg' },
+      { title: 'Event Tarpaulin Display', category: 'Tarpaulin', src: 'designs/7.jpg' },
+      { title: 'Event Tarpaulin Display', category: 'Tarpaulin', src: 'designs/8.jpg' },
+      { title: 'Event Tarpaulin Display', category: 'Tarpaulin', src: 'designs/9.jpg' },
+      { title: 'Event Tarpaulin Display', category: 'Tarpaulin', src: 'designs/10.jpg' },
+      { title: 'Event Tarpaulin Display', category: 'Tarpaulin', src: 'designs/11.jpg' },
+      { title: 'Event Tarpaulin Display', category: 'Tarpaulin', src: 'designs/12.jpg' },
+      { title: 'Event Tarpaulin Display', category: 'Tarpaulin', src: 'designs/13.jpg' },
+      { title: 'Event Tarpaulin Display', category: 'Tarpaulin', src: 'designs/14.jpg' },
+      { title: 'Event Tarpaulin Display', category: 'Tarpaulin', src: 'designs/16.jpg' },
+      { title: 'Event Backdrop Design', category: 'Tarpaulin', src: 'designs/backdrop.png' },
+      { title: 'Diocese of Daet Tarpaulin', category: 'Tarpaulin', src: 'designs/daet copy.png' },
+      { title: 'Diocese of Legazpi Tarpaulin', category: 'Tarpaulin', src: 'designs/legazbi copy.png' },
+      { title: 'Diocese of Libmanan Tarpaulin', category: 'Tarpaulin', src: 'designs/libmanan2 copy.png' },
+      { title: 'Diocese of Masbate Tarpaulin', category: 'Tarpaulin', src: 'designs/masbate copy.png' },
+      { title: 'Diocese of Sorsogon Tarpaulin', category: 'Tarpaulin', src: 'designs/sorsogon.png' },
+      { title: 'Diocese of Virac Tarpaulin', category: 'Tarpaulin', src: 'designs/VIRAC copy.png' }
     ];
 
-    const itemsPerPage = 6;
+    const itemsPerPage = 9;
     let activeCategory = 'All';
     let currentPageNum = 1;
 
