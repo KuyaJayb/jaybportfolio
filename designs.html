@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jay Bonie I. Odiamar | Graphic Designs</title>
+  <style>
+    :root { --bg:#fbf9f6; --panel:#ffffff; --panel2:#f4efe8; --text:#262220; --muted:#6e665f; --accent:#8d674f; --line:#e6dfd5; --max:1040px; }
+    * { box-sizing:border-box; }
+    html { -webkit-text-size-adjust:100%; }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; }
+    a { color:inherit; text-decoration:none; }
+    .wrap { width:min(var(--max), calc(100% - 32px)); margin:auto; }
+    header { position:sticky; top:0; z-index:10; backdrop-filter:blur(14px); background:rgba(251,249,246,.92); border-bottom:1px solid var(--line); }
+    nav { min-height:66px; display:flex; align-items:center; justify-content:space-between; gap:14px; padding:10px 0; }
+    .brand { font-weight:800; letter-spacing:-.04em; font-size:1.08rem; }
+    .brand span { color:var(--accent); }
+    .navlinks { display:flex; flex-wrap:wrap; gap:8px 16px; color:var(--muted); font-size:.9rem; }
+    .navlinks a { padding:4px 2px; }
+    .navlinks a:hover, .navlinks a.active { color:var(--accent); font-weight:700; }
+
+    section { padding:48px 0; }
+    .eyebrow { color:var(--accent); font-size:.76rem; text-transform:uppercase; letter-spacing:.18em; font-weight:800; }
+    h2 { font-size:clamp(1.75rem, 4vw, 2.4rem); line-height:1.15; letter-spacing:-.04em; margin:8px 0 8px; }
+    .sub { color:var(--muted); margin:0 0 24px; }
+
+    .gallery { display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; }
+    .design-card {
+      background:var(--panel); border:1px solid var(--line); border-radius:14px;
+      overflow:hidden; display:flex; flex-direction:column;
+      box-shadow:0 4px 14px rgba(38,34,32,.03);
+    }
+    .thumb {
+      aspect-ratio:4 / 3; background:var(--panel2); border-bottom:1px solid var(--line);
+      display:flex; align-items:center; justify-content:center; cursor:pointer; overflow:hidden; position:relative;
+    }
+    .thumb img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .25s ease; }
+    .design-card:hover .thumb img { transform:scale(1.03); }
+    .meta { padding:14px 16px; }
+    .meta h3 { margin:0 0 4px; font-size:1.02rem; }
+    .meta p { margin:0; color:var(--muted); font-size:.88rem; }
+
+    .pagination {
+      display:flex; align-items:center; justify-content:center; flex-wrap:wrap;
+      gap:8px; margin-top:30px; padding-top:22px; border-top:1px solid var(--line);
+    }
+    .page-btn {
+      background:var(--panel); color:var(--text); border:1px solid var(--line);
+      min-height:42px; padding:8px 14px; border-radius:9px; font:inherit; font-size:.9rem; font-weight:700;
+      cursor:pointer; transition:.15s ease;
+    }
+    .page-btn:hover:not(:disabled) { border-color:var(--accent); color:var(--accent); }
+    .page-btn.active { background:var(--accent); color:#ffffff; border-color:var(--accent); }
+    .page-btn:disabled { opacity:.4; cursor:not-allowed; }
+
+    .lightbox {
+      position:fixed; inset:0; background:rgba(38,34,32,.88); display:none;
+      flex-direction:column; z-index:50;
+    }
+    .lightbox.open { display:flex; }
+    .lightbox-bar {
+      display:flex; align-items:center; justify-content:space-between; gap:10px;
+      padding:12px 16px; background:var(--panel); border-bottom:1px solid var(--line);
+      flex-shrink:0;
+    }
+    .lightbox-title { font-weight:700; font-size:.92rem; color:var(--text); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+    .lb-btn {
+      background:var(--accent); color:#ffffff; border:1px solid var(--accent);
+      min-height:38px; padding:6px 13px; border-radius:8px; font:inherit; font-size:.85rem; font-weight:700; cursor:pointer; flex-shrink:0;
+    }
+    .lightbox-stage {
+      flex:1; display:flex; align-items:center; justify-content:center;
+      padding:16px; overflow:hidden;
+    }
+    .lightbox-stage img {
+      max-width:94vw; max-height:80vh; width:auto; height:auto;
+      border-radius:10px; box-shadow:0 12px 40px rgba(0,0,0,.35); background:#ffffff;
+    }
+
+    footer { border-top:1px solid var(--line); padding:22px 0; color:var(--muted); font-size:.86rem; margin-top:28px; }
+
+    @media (max-width:900px) { .gallery { grid-template-columns:repeat(2, 1fr); } }
+    @media (max-width:760px) {
+      nav { flex-direction:column; align-items:flex-start; gap:8px; padding:12px 0; }
+      .navlinks { width:100%; gap:6px 14px; font-size:.88rem; }
+      section { padding:36px 0; }
+    }
+    @media (max-width:540px) { .gallery { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <a class="brand" href="index.html">JAY BONIE<span>.</span></a>
+      <div class="navlinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a class="active" href="designs.html">Designs</a>
+        <a href="skills.html">Skills</a>
+        <a href="experience.html">Experience</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <div class="wrap">
+        <div class="eyebrow">Portfolio Collection</div>
+        <h2>Graphic Designs</h2>
+        <p class="sub">Tap any design to view it full-screen.</p>
+
+        <div class="gallery" id="gallery"></div>
+        <div class="pagination" id="pagination"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" onclick="if(event.target===this) closeLightbox()">
+    <div class="lightbox-bar">
+      <span class="lightbox-title" id="lb-title">Design Preview</span>
+      <button class="lb-btn" onclick="closeLightbox()">Close</button>
+    </div>
+    <div class="lightbox-stage" onclick="if(event.target===this) closeLightbox()">
+      <img id="lb-img" src="" alt="Design preview">
+    </div>
+  </div>
+
+  <footer><div class="wrap">© <span id="year"></span> Jay Bonie I. Odiamar</div></footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // ADD ALL YOUR DESIGN PHOTOS HERE (save images inside the "designs/" folder):
+    const designs = [
+      { file: 'designs/1.png', title: 'Design 1', tag: 'Graphic Design · Photoshop' },
+      { file: 'designs/2.png', title: 'Design 2', tag: 'Graphic Design · Photoshop' },
+      { file: 'designs/3.jpg', title: 'Design 3', tag: 'Graphic Design' },
+      { file: 'designs/4.jpg', title: 'Design 4', tag: 'Graphic Design' },
+      { file: 'designs/5.jpg', title: 'Design 5', tag: 'Graphic Design' },
+      { file: 'designs/6.jpg', title: 'Design 6', tag: 'Graphic Design' },
+      { file: 'designs/7.jpg', title: 'Design 7', tag: 'Graphic Design' },
+      { file: 'designs/8.jpg', title: 'Design 8', tag: 'Graphic Design' },
+      { file: 'designs/9.jpg', title: 'Design 9', tag: 'Graphic Design' },
+      { file: 'designs/10.jpg', title: 'Design 10', tag: 'Graphic Design' },
+      { file: 'designs/11.jpg', title: 'Design 11', tag: 'Graphic Design' },
+      { file: 'designs/12.jpg', title: 'Design 12', tag: 'Graphic Design' },
+      { file: 'designs/13.jpg', title: 'Design 13', tag: 'Graphic Design' },
+      { file: 'designs/14.jpg', title: 'Design 14', tag: 'Graphic Design' },
+      { file: 'designs/16.jpg', title: 'Design 16', tag: 'Graphic Design' },
+      { file: 'designs/VIRAC copy.png', title: 'Virac', tag: 'Graphic Design · Canva' },
+      { file: 'designs/sorsogon.png', title: 'Sorsogon', tag: 'Graphic Design · Canva' },
+      { file: 'designs/masbate copy.png', title: 'Masbate', tag: 'Graphic Design · Canva' },
+      { file: 'designs/libmanan2 copy.png', title: 'Libmanan', tag: 'Graphic Design · Canva' },
+      { file: 'designs/legazbi copy.png', title: 'Legazpi', tag: 'Graphic Design · Canva' },
+      { file: 'designs/daet copy.png', title: 'Daet', tag: 'Graphic Design · Canva' },
+      { file: 'designs/backdrop.png', title: 'Backdrop Design', tag: 'Event Backdrop · Graphic Design' },
+      { file: 'designs/Elite Newsfeed Logo.png', title: 'Elite Newsfeed Logo', tag: 'Logo Design · Graphic Design' },
+      { file: 'designs/504106776_1013900770929951_8130484112566600891_n.png', title: 'Design 504106776', tag: 'Graphic Design' }
+    ];
+
+    const perPage = 9;
+    let currentPage = 1;
+
+    function renderGallery() {
+      const gallery = document.getElementById('gallery');
+      const start = (currentPage - 1) * perPage;
+      const pageItems = designs.slice(start, start + perPage);
+
+      gallery.innerHTML = pageItems.map((item) => `
+        <article class="design-card">
+          <div class="thumb" onclick="openLightbox('${item.file}', '${item.title.replace(/'/g, "\\'")}')">
+            <img src="${item.file}" alt="${item.title}"
+              onerror="this.style.display='none'; this.parentNode.innerHTML='<span style=&quot;font-size:.82rem;color:#6e665f;padding:12px;text-align:center;&quot;>Add photo:<br>${item.file}</span>';">
+          </div>
+          <div class="meta">
+            <h3>${item.title}</h3>
+            <p>${item.tag}</p>
+          </div>
+        </article>
+      `).join('');
+
+      renderPagination();
+    }
+
+    function renderPagination() {
+      const totalPages = Math.ceil(designs.length / perPage);
+      const pag = document.getElementById('pagination');
+      if (totalPages <= 1) { pag.innerHTML = ''; return; }
+
+      let buttons = `<button class="page-btn" onclick="goToPage(${currentPage - 1})" ${currentPage === 1 ? 'disabled' : ''}>← Prev</button>`;
+      for (let i = 1; i <= totalPages; i++) {
+        buttons += `<button class="page-btn ${i === currentPage ? 'active' : ''}" onclick="goToPage(${i})">${i}</button>`;
+      }
+      buttons += `<button class="page-btn" onclick="goToPage(${currentPage + 1})" ${currentPage === totalPages ? 'disabled' : ''}>Next →</button>`;
+      pag.innerHTML = buttons;
+    }
+
+    function goToPage(page) {
+      const totalPages = Math.ceil(designs.length / perPage);
+      if (page < 1 || page > totalPages) return;
+      currentPage = page;
+      renderGallery();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openLightbox(src, title) {
+      document.getElementById('lb-title').textContent = title;
+      document.getElementById('lb-img').src = src;
+      document.getElementById('lightbox').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+
+    renderGallery();
+  </script>
+</body>
+</html>
